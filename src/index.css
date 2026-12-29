@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  .font-display-serif {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+  .font-display-sans {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
